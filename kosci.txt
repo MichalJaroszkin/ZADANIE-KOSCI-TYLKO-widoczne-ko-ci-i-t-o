@@ -1,0 +1,44 @@
+mainpage.xaml
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="grakosci.MainPage"
+             BackgroundColor="#F5F5DC">
+
+    <VerticalStackLayout Padding="10" Spacing="10">
+
+        <Label
+            Text="Gra w kości. Autor000000"
+            BackgroundColor="#A52A2A"
+            TextColor="White"
+            FontSize="26"
+            HorizontalTextAlignment="Center"
+            Padding="10" />
+
+        <HorizontalStackLayout
+        BackgroundColor="White"
+        HorizontalOptions="Fill">
+
+            <Image x:Name="Dice1" Source="question.jpg" HeightRequest="60" Margin="9"/>
+            <Image x:Name="Dice2" Source="question.jpg" HeightRequest="60" Margin="9"/>
+            <Image x:Name="Dice3" Source="question.jpg" HeightRequest="60" Margin="9"/>
+            <Image x:Name="Dice4" Source="question.jpg" HeightRequest="60" Margin="9"/>
+            <Image x:Name="Dice5" Source="question.jpg" HeightRequest="60" Margin="9"/>
+
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>
+
+
+mainpage.xaml.cs
+
+namespace grakosci;
+
+public partial class MainPage : ContentPage
+{
+    public MainPage()
+    {
+        InitializeComponent();
+    }
+}
